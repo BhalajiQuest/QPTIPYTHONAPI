@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: quantpair-python-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://quantpairtradingindia.co.in,https://www.quantpairtradingindia.co.in
+    plan: free
+    healthCheckPath: /health

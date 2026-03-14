@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+yfinance==0.2.43
+pandas==2.2.3
+numpy==1.26.4
+statsmodels==0.14.4
+scipy==1.14.1
+requests==2.32.3
+pydantic==2.9.2
